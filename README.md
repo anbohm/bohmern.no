@@ -35,6 +35,10 @@ DNS-poster for nettsiden:
 | A | `bohmern.no` | `185.199.109.153` |
 | A | `bohmern.no` | `185.199.110.153` |
 | A | `bohmern.no` | `185.199.111.153` |
+| AAAA | `bohmern.no` | `2606:50c0:8000::153` |
+| AAAA | `bohmern.no` | `2606:50c0:8001::153` |
+| AAAA | `bohmern.no` | `2606:50c0:8002::153` |
+| AAAA | `bohmern.no` | `2606:50c0:8003::153` |
 | CNAME | `www` | `anbohm.github.io` |
 
 > **Viktig:** E-posten bruker samme domene. Ikke endre MX- eller TXT-postene, eller poster for DKIM og DMARC, når du jobber med nettsiden.
